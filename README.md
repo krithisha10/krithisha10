@@ -87,24 +87,57 @@ and forecast future sales using machine learning techniques.
 Python | Pandas | NumPy | PHP | MySQL | Machine Learning
 </p>
 
-<h3>📈 2. Emerging Technologies Dashboard – Power BI</h3>
+
+<h3>
+  📈 2.
+  <a href="https://github.com/krithisha10/Power-BI---Emerging-technologies---Dashboard">
+    Emerging Technologies Dashboard – Power BI
+  </a>
+</h3>
 
 <p>
-Developed an interactive Power BI dashboard during my internship
-at ELGi, analysing emerging technologies across 15 industries.
-The dashboard presents industry-wise insights through
-interactive data visualisations.
+An interactive Power BI dashboard developed during my internship
+at ELGi, exploring emerging technologies across 15 industries
+through data visualisation and industry-wise insights.
 </p>
 
-<b>Key Highlights:</b>
-<ul>
-  <li>Explored emerging technology trends across 15 industries.</li>
-  <li>Organised and analysed industry-related data.</li>
-  <li>Created interactive Power BI visualisations.</li>
-  <li>Presented insights through an interactive dashboard.</li>
-</ul>
-
-<b>Technologies:</b>
+<b>Technologies Used:</b>
 <p>
 Power BI | Data Analysis | Data Visualisation
+</p>
+
+---
+
+---
+
+## 📊 GitHub Activity
+
+You can explore my repositories and projects on
+[my GitHub profile](https://github.com/krithisha10).
+
+---
+
+<h2>🌐 Connect with Me</h2>
+
+<p align="center">
+  <a href="https://github.com/krithisha10">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/krithisha-chandra-sekar-a9710931b/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+## 💡 Currently Learning
+
+- Strengthening my SQL and Python skills.
+- Building interactive dashboards using Power BI.
+- Exploring data analytics and machine learning.
+
+---
+
+<p align="center">
+  <i>Thank you for visiting my GitHub profile! 😊</i>
 </p>
